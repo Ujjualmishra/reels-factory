@@ -1,0 +1,6 @@
+node_modules/
+work/
+output/
+public/*.mp3
+.venv/
+__pycache__/
